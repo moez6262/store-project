@@ -1,0 +1,22 @@
+{
+    "products": [
+        {
+            "name": "لنت ترمز",
+            "price": 500000,
+            "quantity": 10
+        },
+        {
+            "name": "فیلتر روغن",
+            "price": 200000,
+            "quantity": 19
+        }
+    ],
+    "sales": [
+        {
+            "name": "فیلتر روغن",
+            "quantity": 3,
+            "total_price": 600000
+        }
+    ]
+}
+
